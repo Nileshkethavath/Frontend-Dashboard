@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+.ag-theme-alpine .ag-row-hover {
+  background-color: #D3D3D3 !important; /* Tailwind blue-100 */
+  cursor: pointer;
+}
